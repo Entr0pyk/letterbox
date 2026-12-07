@@ -1,0 +1,18 @@
+# Visual Studio and .NET build output
+.vs/
+[Bb]in/
+[Oo]bj/
+artifacts/
+*.user
+*.suo
+*.pubxml*
+TestResults/
+
+# Local configuration, credentials, and database backups
+database.local.txt
+.env
+.env.*
+*.pfx
+*.pem
+*.dump
+*.bak
